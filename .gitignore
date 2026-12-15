@@ -1,0 +1,13 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and temporary files
+*.swp
+*.tmp
+*.bak
+*~
+
+# Packet Tracer temporary or backup files
+*.pkt~
