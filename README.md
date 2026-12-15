@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Network Project
 
 A Cisco Packet Tracer network project containing the latest network design and a previous project version for reference.
@@ -38,3 +39,9 @@ Network-Project/
 - The version 8 file is the primary project file.
 - Version 7 is included for comparison and reference.
 - Project files use the `.pkt` format and should be opened with Cisco Packet Tracer.
+=======
+# Enterprise-architectures-
+An couple of advanced model of Network architecture designing
+
+Mainly graduating projects 
+>>>>>>> 6ec8b76425f00049141aa411ae4927c153263af5
